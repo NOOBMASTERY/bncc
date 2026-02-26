@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ใบสมัคร องค์การนักวิชาชีพในอนาคตแห่งประเทศไทย</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 1cm;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'TH SarabunPSK', 'Sarabun', 'Browallia New', Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+            font-size: 15px;
+            line-height: 1.35;
+        }
+
+        .page {
+            width: 21cm;
+            min-height: 29.7cm;
+            background: white;
+            margin: 0 auto;
+            padding: 1cm;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .form-number {
+            position: absolute;
+            top: 1cm;
+            right: 1.5cm;
+            font-size: 14px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        .logo {
+            width: 85px;
+            height: 85px;
+            margin: 0 auto 5px;
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .header h1 {
+            font-size: 17px;
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+
+        .header h2 {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+
+        .header .program {
+            font-size: 14px;
+            margin-bottom: 2px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .form-line {
+            margin-bottom: 6px;
+            display: flex;
+            align-items: baseline;
+            font-size: 15px;
+        }
+
+        .form-line label {
+            display: inline-block;
+            min-width: fit-content;
+        }
+
+        .form-line input[type="text"],
+        .form-line input[type="tel"],
+        .form-line select {
+            border: none;
+            border-bottom: 1px dotted #000;
+            background: transparent;
+            font-family: inherit;
+            font-size: 15px;
+            outline: none;
+            padding: 0 5px;
+            flex-grow: 1;
+            min-width: 100px;
+        }
+
+        .form-line select {
+            padding: 2px 5px;
+            cursor: pointer;
+        }
+
+        .form-line.multi-input {
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: baseline;
+        }
+
+        .prefix-group {
+            display: inline-flex;
+            gap: 5px;
+            align-items: center;
+            margin: 0 5px;
+        }
+
+        .prefix-option {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+        }
+
+        .prefix-option input[type="radio"] {
+            margin: 0;
+        }
+
+        .checkbox-group {
+            margin: 5px 0 5px 20px;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            margin-right: 8px;
+            margin-left: 0;
+        }
+
+        .checkbox-item label {
+            flex: 1;
+        }
+
+        .signature-section {
+            margin-top: 10px;
+            text-align: right;
+        }
+
+        .consent-section {
+            margin-top: 8px;
+            font-size: 15px;
+        }
+
+        .consent-section h3 {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 4px;
+            text-align: center;
+        }
+
+        .consent-section p {
+            text-indent: 40px;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .inline-input {
+            border-bottom: 1px dotted #000;
+            background: transparent;
+            border-left: none;
+            border-right: none;
+            border-top: none;
+            font-family: inherit;
+            font-size: 15px;
+            outline: none;
+            padding: 0 5px;
+            width: auto;
+            min-width: 80px;
+        }
+
+        .button-container {
+            text-align: center;
+            margin-top: 20px;
+            padding-top: 20px;
+        }
+
+        button {
+            padding: 12px 30px;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 0 10px;
+            font-family: inherit;
+        }
+
+        .btn-print {
+            background: linear-gradient(135deg, #56ab2f 0%, #a8e063 100%);
+            color: white;
+        }
+
+        .btn-print:hover {
+            opacity: 0.9;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .page {
+                box-shadow: none;
+                margin: 0;
+                width: 100%;
+            }
+
+            .button-container {
+                display: none;
+            }
+
+            input, select {
+                border-bottom-color: #000 !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .page {
+                width: 100%;
+                padding: 1cm;
+            }
+
+            .form-line {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="form-number">
+            แบบ อวท.๐๑
+        </div>
+
+        <div class="header">
+            <div class="logo">
+                <img id="logoImg" alt="โลโก้ อวท.">
+            </div>
+            <h1>ใบสมัคร</h1>
+            <h2>สมาชิกองค์การนักวิชาชีพในอนาคตแห่งประเทศไทย</h2>
+            <div class="program">
+                <span>วิทยาลัย</span>
+                <input type="text" id="collegeHeader" class="inline-input" style="width: 250px; text-align: center;">
+            </div>
+        </div>
+
+        <form id="rtcForm">
+            <div class="form-line">
+                <label>สำนักงานองค์การนักวิชาชีพในอนาคตแห่งประเทศไทย วิทยาลัย</label>
+                <input type="text" id="college" style="width: 200px;">
+            </div>
+
+            <div class="form-line multi-input">
+                <label>วันที่</label>
+                <select id="day" style="width: 60px;">
+                    <option value="">-</option>
+                </select>
+                <label>เดือน</label>
+                <select id="month" style="width: 120px;">
+                    <option value="">-</option>
+                </select>
+                <label>พ.ศ.</label>
+                <select id="year" style="width: 80px;">
+                    <option value="">-</option>
+                </select>
+            </div>
+
+            <div class="form-line">
+                <label>ข้าพเจ้า</label>
+                <div class="prefix-group">
+                    <div class="prefix-option">
+                        <input type="radio" name="prefix" id="prefixMr" value="นาย">
+                        <label for="prefixMr">นาย</label>
+                    </div>
+                    <div class="prefix-option">
+                        <input type="radio" name="prefix" id="prefixMs" value="นางสาว">
+                        <label for="prefixMs">นางสาว</label>
+                    </div>
+                </div>
+                <input type="text" id="fullName" style="width: 250px;">
+                <label>เป็นนักเรียน นักศึกษา</label>
+            </div>
+
+            <div class="form-line multi-input">
+                <label>ระดับชั้น</label>
+                <input type="text" id="classLevel" class="inline-input" style="width: 80px;">
+                <label>สาขาวิชา</label>
+                <input type="text" id="major1" class="inline-input" style="width: 150px;">
+                <label>สาขางาน</label>
+                <input type="text" id="majorWork" class="inline-input" style="width: 150px;">
+            </div>
+
+            <div class="form-line multi-input">
+                <label>วิทยาลัย</label>
+                <input type="text" id="college2" class="inline-input" style="width: 150px;">
+                <label>เกิดวันที่</label>
+                <select id="birthDay" style="width: 60px;">
+                    <option value="">-</option>
+                </select>
+                <label>เดือน</label>
+                <select id="birthMonth" style="width: 120px;">
+                    <option value="">-</option>
+                </select>
+                <label>พ.ศ.</label>
+                <select id="birthYear" style="width: 80px;">
+                    <option value="">-</option>
+                </select>
+            </div>
+
+            <div class="form-line multi-input">
+                <label>ที่อยู่ปัจจุบันบ้านเลขที่</label>
+                <input type="text" id="houseNo" class="inline-input" style="width: 60px;">
+                <label>ตรอก/ซอย</label>
+                <input type="text" id="soi" class="inline-input" style="width: 100px;">
+                <label>ถนน/หมู่ที่</label>
+                <input type="text" id="road" class="inline-input" style="width: 100px;">
+                <label>แขวง/ตำบล</label>
+                <input type="text" id="subdistrict" class="inline-input" style="width: 100px;">
+            </div>
+
+            <div class="form-line multi-input">
+                <label>เขต/อำเภอ</label>
+                <input type="text" id="district" class="inline-input" style="width: 120px;">
+                <label>จังหวัด</label>
+                <input type="text" id="province" class="inline-input" style="width: 120px;">
+                <label>รหัสไปรษณีย์</label>
+                <input type="text" id="zipcode" class="inline-input" style="width: 80px;">
+                <label>โทรศัพท์</label>
+                <input type="text" id="phone1" class="inline-input" style="width: 100px;">
+            </div>
+
+            <div class="form-line multi-input">
+                <label>ชื่อบิดา</label>
+                <input type="text" id="fatherName" class="inline-input" style="width: 200px;">
+                <label>ชื่อมารดา</label>
+                <input type="text" id="motherName" class="inline-input" style="width: 200px;">
+            </div>
+
+            <div class="form-line">
+                <label>ข้าพเจ้าขอสมัครเป็นสมาชิกองค์การนักวิชาชีพในอนาคตแห่งประเทศไทย วิทยาลัย</label>
+                <input type="text" id="college3" class="inline-input" style="width: 150px;">
+                <label>โดยให้ถือกฎกว่า</label>
+            </div>
+
+            <div class="checkbox-group">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="condition1">
+                    <label for="condition1">ข้อ ๑. ข้าพเจ้าจะปฏิบัติรักษาตามกฎข้อบังคับของชาติ ศาสนา และพระมหากษัตริย์</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="condition2">
+                    <label for="condition2">ข้อ ๒. ข้าพเจ้าจะปฏิบัติรักษาวินัยอันดีอันเคร่งครัดอยู่เสมอและพร้อมที่จะปฏิบัติต่อมติของค์การนักวิชาชีพในอนาคตแห่งประเทศไทย ของวิทยาลัยด้วยความเต็มใจ</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="condition3">
+                    <label for="condition3">ข้อ ๓. ข้าพเจ้าจะมีความสนใจในการศึกษาเล่าเรียนและหน้าที่ของตนทุกประการ ด้วยหลักสำคัญว่ามีระดับความรู้ ของค์การนักวิชาชีพในอนาคตแห่งประเทศไทย ของวิทยาลัยควรที่จะรับผิดชอบในหน้าที่</label>
+                </div>
+            </div>
+
+            <div class="signature-section">
+                <div>ลงชื่อ<input type="text" id="signApplicant" class="inline-input" style="width: 200px; margin: 0 10px;">ผู้สมัคร</div>
+                <div style="margin-right: 80px;">(<input type="text" id="signApplicantText" class="inline-input" style="width: 200px;">)</div>
+            </div>
+
+            <div class="consent-section">
+                <h3>คำรับรองให้ความยินยอม</h3>
+                <div style="margin-bottom: 4px;">ข้าพเจ้า</div>
+                <div style="margin-bottom: 4px;">
+                    <div class="prefix-group" style="display: inline-flex; margin: 0 5px;">
+                        <div class="prefix-option">
+                            <input type="radio" name="guardianPrefix" id="guardianPrefixMr" value="นาย">
+                            <label for="guardianPrefixMr">นาย</label>
+                        </div>
+                        <div class="prefix-option">
+                            <input type="radio" name="guardianPrefix" id="guardianPrefixMrs" value="นาง">
+                            <label for="guardianPrefixMrs">นาง</label>
+                        </div>
+                        <div class="prefix-option">
+                            <input type="radio" name="guardianPrefix" id="guardianPrefixMs" value="นางสาว">
+                            <label for="guardianPrefixMs">นางสาว</label>
+                        </div>
+                    </div>
+                    <input type="text" id="guardianName" class="inline-input" style="width: 200px;"> เป็นผู้ปกครองโดยถูกต้องตามกฏหมายของเด็ก
+                    <div class="prefix-group" style="display: inline-flex; margin: 0 5px;">
+                        <div class="prefix-option">
+                            <input type="radio" name="studentPrefixConsent" id="studentPrefixConsentMr" value="นาย">
+                            <label for="studentPrefixConsentMr">นาย</label>
+                        </div>
+                        <div class="prefix-option">
+                            <input type="radio" name="studentPrefixConsent" id="studentPrefixConsentMs" value="นางสาว">
+                            <label for="studentPrefixConsentMs">นางสาว</label>
+                        </div>
+                    </div>
+                </div>
+                <div style="margin-bottom: 4px;">
+                    <input type="text" id="studentNameConsent" class="inline-input" style="width: 200px;">ผู้สมัครเป็นสมาชิกองค์การนักวิชาชีพในอนาคตแห่งประเทศไทย วิทยาลัย<input type="text" id="collegeConsent" class="inline-input" style="width: 150px;"> ได้
+                </div>
+                <div style="margin-bottom: 4px;">
+                    ทราบและอนุญาตในการสมัครเป็นสมาชิกของค์การ และยินดีให้การสนับสนุนทุกประการ
+                </div>
+
+                <div class="signature-section">
+                    <div>ลงชื่อ<input type="text" id="signGuardian" class="inline-input" style="width: 200px; margin: 0 10px;">ผู้ปกครอง</div>
+                    <div style="margin-right: 80px;">(<input type="text" id="signGuardianText" class="inline-input" style="width: 200px;">)</div>
+                </div>
+            </div>
+
+            <div class="form-line multi-input" style="margin-top: 15px;">
+                <label>พันธมิตรสมาชิกตัวผู้แทน วันที่</label>
+                <select id="witnessDay" style="width: 60px;">
+                    <option value="">-</option>
+                </select>
+                <label>เดือน</label>
+                <select id="witnessMonth" style="width: 120px;">
+                    <option value="">-</option>
+                </select>
+                <label>พ.ศ.</label>
+                <select id="witnessYear" style="width: 80px;">
+                    <option value="">-</option>
+                </select>
+            </div>
+
+            <div class="signature-section" style="margin-top: 10px;">
+                <div>ลงชื่อ<input type="text" id="signOfficer" class="inline-input" style="width: 200px; margin: 0 10px;">นายทะเบียน</div>
+                <div style="margin-right: 80px;">(<input type="text" id="signOfficerText" class="inline-input" style="width: 200px;">)</div>
+            </div>
+        </form>
+
+        <div class="button-container">
+            <button type="button" class="btn-print" onclick="printForm()">🖨️ พิมพ์เป็น PDF</button>
+        </div>
+    </div>
+
+    <script>
+        // Thai months
+        const thaiMonths = [
+            'มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน',
+            'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม'
+        ];
+
+        // Populate dropdowns
+        function populateDays(selectId) {
+            const select = document.getElementById(selectId);
+            for (let i = 1; i <= 31; i++) {
+                const option = document.createElement('option');
+                option.value = i;
+                option.textContent = i;
+                select.appendChild(option);
+            }
+        }
+
+        function populateMonths(selectId) {
+            const select = document.getElementById(selectId);
+            thaiMonths.forEach((month, index) => {
+                const option = document.createElement('option');
+                option.value = month;
+                option.textContent = month;
+                select.appendChild(option);
+            });
+        }
+
+        function populateYears(selectId, startYear, endYear) {
+            const select = document.getElementById(selectId);
+            for (let i = endYear; i >= startYear; i--) {
+                const option = document.createElement('option');
+                option.value = i;
+                option.textContent = i;
+                select.appendChild(option);
+            }
+        }
+
+        // Initialize
+        window.onload = function() {
+            // Load logo - LOGO_PLACEHOLDER
+            document.getElementById('logoImg').src = 'data:image/jpeg;base64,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';
+            
+            // Populate all date dropdowns
+            populateDays('day');
+            populateDays('birthDay');
+            populateDays('witnessDay');
+            
+            populateMonths('month');
+            populateMonths('birthMonth');
+            populateMonths('witnessMonth');
+            
+            const currentYear = new Date().getFullYear() + 543; // Thai year
+            populateYears('year', currentYear - 10, currentYear + 10);
+            populateYears('birthYear', currentYear - 100, currentYear);
+            populateYears('witnessYear', currentYear - 10, currentYear + 10);
+
+            // Set current date
+            const today = new Date();
+            document.getElementById('day').value = today.getDate();
+            document.getElementById('month').value = thaiMonths[today.getMonth()];
+            document.getElementById('year').value = currentYear;
+
+            // Sync college fields
+            const collegeFields = ['collegeHeader', 'college', 'college2', 'college3', 'collegeConsent'];
+            
+            function syncCollegeFields(value) {
+                collegeFields.forEach(id => {
+                    document.getElementById(id).value = value;
+                });
+            }
+            
+            collegeFields.forEach(id => {
+                document.getElementById(id).addEventListener('input', function() {
+                    syncCollegeFields(this.value);
+                });
+            });
+        }
+
+        document.getElementById('rtcForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+        });
+
+        function printForm() {
+            try {
+                const userConfirm = confirm('📋 คุณต้องการพิมพ์เป็น PDF ใช่หรือไม่?\n\nวิธีบันทึก:\n1. เลือก "Save as PDF" หรือ "Microsoft Print to PDF"\n2. กดปุ่ม "Save" หรือ "บันทึก"\n3. เลือกตำแหน่งที่ต้องการบันทึกไฟล์');
+                
+                if (userConfirm) {
+                    setTimeout(function() {
+                        window.print();
+                    }, 100);
+                }
+            } catch (error) {
+                alert('เกิดข้อผิดพลาด: ' + error.message + '\n\nกรุณาลองใช้ปุ่ม Ctrl+P (Windows) หรือ Cmd+P (Mac) แทน');
+            }
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'p') {
+                e.preventDefault();
+                printForm();
+            }
+        });
+    </script>
+</body>
+</html>
